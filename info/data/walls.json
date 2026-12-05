@@ -1,0 +1,714 @@
+[
+  {
+    "id": "_419it",
+    "length_cm": 1277.1,
+    "depth_cm": 25,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      -274,
+      -3586.2
+    ],
+    "p2_cm": [
+      1003.1,
+      -3586.3
+    ],
+    "holes": [
+      {
+        "id": "_fdc3z",
+        "type": "window",
+        "width_cm": 146,
+        "height_cm": 250,
+        "p1_cm": [
+          758.1,
+          -3586.3
+        ],
+        "p2_cm": [
+          904.1,
+          -3586.3
+        ],
+        "opening": "r-l"
+      },
+      {
+        "id": "_p62qo",
+        "type": "window",
+        "width_cm": 92,
+        "height_cm": 250,
+        "p1_cm": [
+          -159.2,
+          -3586.2
+        ],
+        "p2_cm": [
+          -67.2,
+          -3586.2
+        ],
+        "opening": "r-l"
+      },
+      {
+        "id": "_1k5qm",
+        "type": "window",
+        "width_cm": 152,
+        "height_cm": 250,
+        "p1_cm": [
+          110.1,
+          -3586.2
+        ],
+        "p2_cm": [
+          262.1,
+          -3586.3
+        ],
+        "opening": "r-l"
+      },
+      {
+        "id": "_gd2z4",
+        "type": "window",
+        "width_cm": 151.8,
+        "height_cm": 250,
+        "p1_cm": [
+          432.2,
+          -3586.3
+        ],
+        "p2_cm": [
+          584.0,
+          -3586.3
+        ],
+        "opening": "r-l"
+      }
+    ]
+  },
+  {
+    "id": "_f856i",
+    "length_cm": 901.1,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      -261.7,
+      -3130.4
+    ],
+    "p2_cm": [
+      639.3,
+      -3130.4
+    ],
+    "holes": [
+      {
+        "id": "_c7x6v",
+        "type": "single",
+        "width_cm": 80,
+        "height_cm": 210,
+        "p1_cm": [
+          -41.0,
+          -3130.4
+        ],
+        "p2_cm": [
+          39.0,
+          -3130.4
+        ],
+        "opening": "l-r"
+      },
+      {
+        "id": "_6h3hm",
+        "type": "single",
+        "width_cm": 80,
+        "height_cm": 210,
+        "p1_cm": [
+          69.0,
+          -3130.4
+        ],
+        "p2_cm": [
+          149.0,
+          -3130.4
+        ],
+        "opening": "l-l"
+      },
+      {
+        "id": "_p9n9y",
+        "type": "single",
+        "width_cm": 80,
+        "height_cm": 210,
+        "p1_cm": [
+          361.7,
+          -3130.4
+        ],
+        "p2_cm": [
+          441.7,
+          -3130.4
+        ],
+        "opening": "l-l"
+      }
+    ]
+  },
+  {
+    "id": "_fbwd4",
+    "length_cm": 773.9,
+    "depth_cm": 25,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      -274,
+      -3586.2
+    ],
+    "p2_cm": [
+      -274.4,
+      -2812.3
+    ],
+    "holes": [
+      {
+        "id": "_y9epg",
+        "type": "window",
+        "width_cm": 152.4,
+        "height_cm": 250,
+        "p1_cm": [
+          -274.1,
+          -3385.5
+        ],
+        "p2_cm": [
+          -274.2,
+          -3233.1
+        ],
+        "opening": "r-l"
+      }
+    ]
+  },
+  {
+    "id": "_40vxt",
+    "length_cm": 572.7,
+    "depth_cm": 25,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      298.3,
+      -2812.4
+    ],
+    "p2_cm": [
+      -274.4,
+      -2812.3
+    ],
+    "holes": []
+  },
+  {
+    "id": "_9ggnk",
+    "length_cm": 564.0,
+    "depth_cm": 25,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      1003.1,
+      -3586.3
+    ],
+    "p2_cm": [
+      1003.0,
+      -3022.3
+    ],
+    "holes": []
+  },
+  {
+    "id": "_2sa6p",
+    "length_cm": 552.6,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      -261.8,
+      -3000.3
+    ],
+    "p2_cm": [
+      290.8,
+      -3000.4
+    ],
+    "holes": [
+      {
+        "id": "_mog2n",
+        "type": "single",
+        "width_cm": 70,
+        "height_cm": 210,
+        "p1_cm": [
+          -158.4,
+          -3000.4
+        ],
+        "p2_cm": [
+          -88.4,
+          -3000.4
+        ],
+        "opening": "l-l"
+      },
+      {
+        "id": "_tehhh",
+        "type": "single",
+        "width_cm": 70,
+        "height_cm": 210,
+        "p1_cm": [
+          71.6,
+          -3000.4
+        ],
+        "p2_cm": [
+          141.6,
+          -3000.4
+        ],
+        "opening": "l-l"
+      },
+      {
+        "id": "_b8jed",
+        "type": "single",
+        "width_cm": 60,
+        "height_cm": 210,
+        "p1_cm": [
+          195.7,
+          -3000.4
+        ],
+        "p2_cm": [
+          255.7,
+          -3000.4
+        ],
+        "opening": "l-l"
+      }
+    ]
+  },
+  {
+    "id": "_mzsva",
+    "length_cm": 469.0,
+    "depth_cm": 25,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      767.3,
+      -2920.9
+    ],
+    "p2_cm": [
+      298.3,
+      -2921.1
+    ],
+    "holes": [
+      {
+        "id": "_w6jvm",
+        "type": "single",
+        "width_cm": 107,
+        "height_cm": 210,
+        "p1_cm": [
+          724.7,
+          -2920.9
+        ],
+        "p2_cm": [
+          617.7,
+          -2920.9
+        ],
+        "opening": "l-r"
+      }
+    ]
+  },
+  {
+    "id": "_oyy0k",
+    "length_cm": 461.9,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": true,
+    "p1_cm": [
+      -261.8,
+      -3019.7
+    ],
+    "p2_cm": [
+      200.1,
+      -3019.7
+    ],
+    "holes": [
+      {
+        "id": "_gm38u",
+        "type": "doorway",
+        "width_cm": 80,
+        "height_cm": 210,
+        "p1_cm": [
+          -179.9,
+          -3019.7
+        ],
+        "p2_cm": [
+          -99.9,
+          -3019.7
+        ],
+        "opening": "r"
+      },
+      {
+        "id": "_6xus8",
+        "type": "doorway",
+        "width_cm": 80,
+        "height_cm": 210,
+        "p1_cm": [
+          98.8,
+          -3019.7
+        ],
+        "p2_cm": [
+          178.8,
+          -3019.7
+        ],
+        "opening": "r"
+      }
+    ]
+  },
+  {
+    "id": "_rlpgc",
+    "length_cm": 443.4,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      639.3,
+      -3130.4
+    ],
+    "p2_cm": [
+      639.3,
+      -3573.8
+    ],
+    "holes": []
+  },
+  {
+    "id": "_vofzd",
+    "length_cm": 438.4,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      54.0,
+      -3573.7
+    ],
+    "p2_cm": [
+      54.0,
+      -3135.4
+    ],
+    "holes": []
+  },
+  {
+    "id": "_en9q7",
+    "length_cm": 438.4,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      346.8,
+      -3573.8
+    ],
+    "p2_cm": [
+      346.8,
+      -3135.4
+    ],
+    "holes": []
+  },
+  {
+    "id": "_cycg7",
+    "length_cm": 170.5,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      160.3,
+      -2995.4
+    ],
+    "p2_cm": [
+      160.3,
+      -2824.9
+    ],
+    "holes": []
+  },
+  {
+    "id": "_x0s03",
+    "length_cm": 135.0,
+    "depth_cm": 25,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      1003.0,
+      -3022.3
+    ],
+    "p2_cm": [
+      868.0,
+      -3022.3
+    ],
+    "holes": []
+  },
+  {
+    "id": "_d4b0q",
+    "length_cm": 125.9,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      855.5,
+      -3029.8
+    ],
+    "p2_cm": [
+      729.7,
+      -3029.8
+    ],
+    "holes": []
+  },
+  {
+    "id": "_i2k35",
+    "length_cm": 120.0,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      -179.3,
+      -3005.4
+    ],
+    "p2_cm": [
+      -179.3,
+      -3125.4
+    ],
+    "holes": [
+      {
+        "id": "_7hlyn",
+        "type": "door_book",
+        "width_cm": 80,
+        "height_cm": 210,
+        "p1_cm": [
+          -179.3,
+          -3026.7
+        ],
+        "p2_cm": [
+          -179.3,
+          -3106.7
+        ],
+        "opening": "r-l"
+      }
+    ]
+  },
+  {
+    "id": "_2gvbc",
+    "length_cm": 117.8,
+    "depth_cm": 4,
+    "height_cm": 270,
+    "demount": true,
+    "p1_cm": [
+      -30.1,
+      -2896.9
+    ],
+    "p2_cm": [
+      -30.1,
+      -3014.7
+    ],
+    "holes": []
+  },
+  {
+    "id": "_nzh30",
+    "length_cm": 117.8,
+    "depth_cm": 4,
+    "height_cm": 270,
+    "demount": true,
+    "p1_cm": [
+      14.2,
+      -2896.9
+    ],
+    "p2_cm": [
+      14.2,
+      -3014.7
+    ],
+    "holes": []
+  },
+  {
+    "id": "_vp3nx",
+    "length_cm": 108.7,
+    "depth_cm": 25,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      298.3,
+      -2812.4
+    ],
+    "p2_cm": [
+      298.3,
+      -2921.1
+    ],
+    "holes": []
+  },
+  {
+    "id": "_di1ny",
+    "length_cm": 100.7,
+    "depth_cm": 25,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      868.0,
+      -2980.3
+    ],
+    "p2_cm": [
+      767.3,
+      -2980.3
+    ],
+    "holes": []
+  },
+  {
+    "id": "_bth0b",
+    "length_cm": 98.5,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      -29.6,
+      -2896.9
+    ],
+    "p2_cm": [
+      -29.6,
+      -2995.4
+    ],
+    "holes": []
+  },
+  {
+    "id": "_srxt1",
+    "length_cm": 98.5,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      19.9,
+      -2896.9
+    ],
+    "p2_cm": [
+      19.9,
+      -2995.4
+    ],
+    "holes": []
+  },
+  {
+    "id": "_clttw",
+    "length_cm": 90.5,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": true,
+    "p1_cm": [
+      285.8,
+      -2928.6
+    ],
+    "p2_cm": [
+      195.3,
+      -2928.6
+    ],
+    "holes": []
+  },
+  {
+    "id": "_ke9yg",
+    "length_cm": 86.1,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": true,
+    "p1_cm": [
+      195.3,
+      -2928.6
+    ],
+    "p2_cm": [
+      195.1,
+      -3014.7
+    ],
+    "holes": []
+  },
+  {
+    "id": "_rdf3q",
+    "length_cm": 83.5,
+    "depth_cm": 4,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      -46.6,
+      -2894.9
+    ],
+    "p2_cm": [
+      36.9,
+      -2894.9
+    ],
+    "holes": []
+  },
+  {
+    "id": "_8ndec",
+    "length_cm": 70.0,
+    "depth_cm": 4,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      -46.6,
+      -2824.9
+    ],
+    "p2_cm": [
+      -46.6,
+      -2894.9
+    ],
+    "holes": []
+  },
+  {
+    "id": "_2wocw",
+    "length_cm": 70.0,
+    "depth_cm": 4,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      36.9,
+      -2894.9
+    ],
+    "p2_cm": [
+      36.9,
+      -2824.9
+    ],
+    "holes": []
+  },
+  {
+    "id": "_hfpww",
+    "length_cm": 66.8,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      290.8,
+      -3000.4
+    ],
+    "p2_cm": [
+      290.8,
+      -2933.6
+    ],
+    "holes": []
+  },
+  {
+    "id": "_yjvs5",
+    "length_cm": 64.7,
+    "depth_cm": 10,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      729.7,
+      -3029.8
+    ],
+    "p2_cm": [
+      729.7,
+      -3094.6
+    ],
+    "holes": []
+  },
+  {
+    "id": "_uqqji",
+    "length_cm": 59.5,
+    "depth_cm": 25,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      767.3,
+      -2980.3
+    ],
+    "p2_cm": [
+      767.3,
+      -2920.9
+    ],
+    "holes": []
+  },
+  {
+    "id": "_lu9bz",
+    "length_cm": 42.0,
+    "depth_cm": 25,
+    "height_cm": 270,
+    "demount": false,
+    "p1_cm": [
+      868.0,
+      -3022.3
+    ],
+    "p2_cm": [
+      868.0,
+      -2980.3
+    ],
+    "holes": []
+  }
+]

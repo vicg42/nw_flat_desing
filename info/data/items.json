@@ -1,0 +1,1220 @@
+[
+  {
+    "id": "_f0n4b",
+    "name": "beauty_table",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 80,
+    "height_cm": 45,
+    "self_height_cm": 0,
+    "center_cm": [
+      319.3,
+      -3513.8
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_6w7jg",
+    "name": "bed_single",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 210,
+    "height_cm": 100,
+    "self_height_cm": 77,
+    "center_cm": [
+      291.8,
+      -3361.0
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_j6ed4",
+    "name": "ceo_table",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 150,
+    "height_cm": 70,
+    "self_height_cm": 75,
+    "center_cm": [
+      94.0,
+      -3471.2
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_howbh",
+    "name": "chair_ikea_ekenaset",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 64,
+    "height_cm": 78,
+    "self_height_cm": 76,
+    "center_cm": [
+      127.1,
+      -3278.4
+    ],
+    "angle": 57.47
+  },
+  {
+    "id": "_tw181",
+    "name": "chair_wishbone",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 56,
+    "height_cm": 54,
+    "self_height_cm": 76,
+    "center_cm": [
+      265.0,
+      -3513.8
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_l1t23",
+    "name": "curtains",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 280,
+    "height_cm": 20,
+    "self_height_cm": 0,
+    "center_cm": [
+      201.8,
+      -3564.4
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_mreer",
+    "name": "office_chair",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 50,
+    "height_cm": 50,
+    "self_height_cm": 112,
+    "center_cm": [
+      139.1,
+      -3471.1
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_2bpbn",
+    "name": "radiator_old",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 40,
+    "height_cm": 6.5,
+    "self_height_cm": 60,
+    "center_cm": [
+      302.9,
+      -3565.8
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_2tdjl",
+    "name": "radiator_steel",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 40,
+    "height_cm": 10,
+    "self_height_cm": 53,
+    "center_cm": [
+      303.1,
+      -3567.4
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_sjt7c",
+    "name": "shelf",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 150,
+    "height_cm": 20,
+    "self_height_cm": 3,
+    "center_cm": [
+      69.0,
+      -3471.2
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_8iuev",
+    "name": "shelf",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 150,
+    "height_cm": 20,
+    "self_height_cm": 3,
+    "center_cm": [
+      69.0,
+      -3471.2
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_roo60",
+    "name": "stillage_floor_book",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 80,
+    "height_cm": 35,
+    "self_height_cm": 200,
+    "center_cm": [
+      76.5,
+      -3356.2
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_1o947",
+    "name": "torchere",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 45,
+    "height_cm": 45,
+    "self_height_cm": 180,
+    "center_cm": [
+      83.7,
+      -3242.0
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_xy6oo",
+    "name": "ward_double",
+    "room_id": "_0p0v5",
+    "room": "Комната (имя зоны в проекте: «Комната сына»; по комментариям и макияжному столику — комната дочки)",
+    "width_cm": 163,
+    "height_cm": 60,
+    "self_height_cm": 270,
+    "center_cm": [
+      260.3,
+      -3166.6
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_m2wip",
+    "name": "built_in_sink",
+    "room_id": "_3xqr8",
+    "room": "Душевая гостевая (поддон 120x80 + унитаз + раковина)",
+    "width_cm": 50,
+    "height_cm": 30,
+    "self_height_cm": 7,
+    "center_cm": [
+      140.3,
+      -2961.3
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_ibd7x",
+    "name": "rectangular_tray_true",
+    "room_id": "_3xqr8",
+    "room": "Душевая гостевая (поддон 120x80 + унитаз + раковина)",
+    "width_cm": 120,
+    "height_cm": 80,
+    "self_height_cm": 10,
+    "center_cm": [
+      95.3,
+      -2864.9
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_2ge3n",
+    "name": "toilet_with_frame",
+    "room_id": "_3xqr8",
+    "room": "Душевая гостевая (поддон 120x80 + унитаз + раковина)",
+    "width_cm": 38,
+    "height_cm": 72,
+    "self_height_cm": 34,
+    "center_cm": [
+      40.9,
+      -2948.2
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_vwi0q",
+    "name": "towel_dryer_electro",
+    "room_id": "_3xqr8",
+    "room": "Душевая гостевая (поддон 120x80 + унитаз + раковина)",
+    "width_cm": 30,
+    "height_cm": 15,
+    "self_height_cm": 60,
+    "center_cm": [
+      47.1,
+      -2988.3
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_1p3d4",
+    "name": "ows_shelves",
+    "room_id": "_7mu22",
+    "room": "Кладовая-сушилка (дверь-книжка)",
+    "width_cm": 120,
+    "height_cm": 35,
+    "self_height_cm": 270,
+    "center_cm": [
+      -244.3,
+      -3065.4
+    ],
+    "angle": 90.03
+  },
+  {
+    "id": "_q3xu4",
+    "name": "ows_shelves",
+    "room_id": "_7mu22",
+    "room": "Кладовая-сушилка (дверь-книжка)",
+    "width_cm": 40,
+    "height_cm": 35,
+    "self_height_cm": 270,
+    "center_cm": [
+      -206.9,
+      -3022.9
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_rw93e",
+    "name": "ows_shelves",
+    "room_id": "_7mu22",
+    "room": "Кладовая-сушилка (дверь-книжка)",
+    "width_cm": 40,
+    "height_cm": 35,
+    "self_height_cm": 270,
+    "center_cm": [
+      -204.3,
+      -3107.9
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_u3z1a",
+    "name": "bed_single",
+    "room_id": "_egtif",
+    "room": "Комната сына (по стрелке-комментарию)",
+    "width_cm": 210,
+    "height_cm": 100,
+    "self_height_cm": 77,
+    "center_cm": [
+      584.3,
+      -3360.3
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_kzkyh",
+    "name": "ceo_table",
+    "room_id": "_egtif",
+    "room": "Комната сына (по стрелке-комментарию)",
+    "width_cm": 150,
+    "height_cm": 70,
+    "self_height_cm": 75,
+    "center_cm": [
+      386.8,
+      -3472.2
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_16yi3",
+    "name": "chair_ikea_ekenaset",
+    "room_id": "_egtif",
+    "room": "Комната сына (по стрелке-комментарию)",
+    "width_cm": 64,
+    "height_cm": 78,
+    "self_height_cm": 76,
+    "center_cm": [
+      539.7,
+      -3507.3
+    ],
+    "angle": 252.85
+  },
+  {
+    "id": "_cerab",
+    "name": "commode",
+    "room_id": "_egtif",
+    "room": "Комната сына (по стрелке-комментарию)",
+    "width_cm": 120,
+    "height_cm": 40,
+    "self_height_cm": 68,
+    "center_cm": [
+      373.9,
+      -3335.7
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_k2nx2",
+    "name": "curtains",
+    "room_id": "_egtif",
+    "room": "Комната сына (по стрелке-комментарию)",
+    "width_cm": 280,
+    "height_cm": 20,
+    "self_height_cm": 0,
+    "center_cm": [
+      491.8,
+      -3564.4
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_1qvwg",
+    "name": "office_chair",
+    "room_id": "_egtif",
+    "room": "Комната сына (по стрелке-комментарию)",
+    "width_cm": 50,
+    "height_cm": 50,
+    "self_height_cm": 112,
+    "center_cm": [
+      426.2,
+      -3475.2
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_zuaun",
+    "name": "radiator_old",
+    "room_id": "_egtif",
+    "room": "Комната сына (по стрелке-комментарию)",
+    "width_cm": 40,
+    "height_cm": 6.5,
+    "self_height_cm": 60,
+    "center_cm": [
+      389.4,
+      -3565.8
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_jdqv3",
+    "name": "radiator_steel",
+    "room_id": "_egtif",
+    "room": "Комната сына (по стрелке-комментарию)",
+    "width_cm": 40,
+    "height_cm": 10,
+    "self_height_cm": 53,
+    "center_cm": [
+      390.4,
+      -3567.8
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_00epp",
+    "name": "shelf",
+    "room_id": "_egtif",
+    "room": "Комната сына (по стрелке-комментарию)",
+    "width_cm": 150,
+    "height_cm": 20,
+    "self_height_cm": 3,
+    "center_cm": [
+      361.8,
+      -3472.2
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_8kegi",
+    "name": "shelf",
+    "room_id": "_egtif",
+    "room": "Комната сына (по стрелке-комментарию)",
+    "width_cm": 150,
+    "height_cm": 20,
+    "self_height_cm": 3,
+    "center_cm": [
+      361.8,
+      -3472.2
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_5dofj",
+    "name": "torchere",
+    "room_id": "_egtif",
+    "room": "Комната сына (по стрелке-комментарию)",
+    "width_cm": 45,
+    "height_cm": 45,
+    "self_height_cm": 180,
+    "center_cm": [
+      601.8,
+      -3512.0
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_ywf4q",
+    "name": "tv",
+    "room_id": "_egtif",
+    "room": "Комната сына (по стрелке-комментарию)",
+    "width_cm": 104,
+    "height_cm": 10,
+    "self_height_cm": 59,
+    "center_cm": [
+      356.8,
+      -3332.7
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_k8rr1",
+    "name": "ward_double",
+    "room_id": "_egtif",
+    "room": "Комната сына (по стрелке-комментарию)",
+    "width_cm": 163,
+    "height_cm": 60,
+    "self_height_cm": 270,
+    "center_cm": [
+      552.8,
+      -3166.6
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_lzkm8",
+    "name": "ows_hanger",
+    "room_id": "_h56b8",
+    "room": "Гардеробная",
+    "width_cm": 120,
+    "height_cm": 60,
+    "self_height_cm": 270,
+    "center_cm": [
+      225.3,
+      -2854.9
+    ],
+    "angle": 359.99
+  },
+  {
+    "id": "_u274q",
+    "name": "ows_shelves",
+    "room_id": "_h56b8",
+    "room": "Гардеробная",
+    "width_cm": 100,
+    "height_cm": 35,
+    "self_height_cm": 270,
+    "center_cm": [
+      268.3,
+      -2934.9
+    ],
+    "angle": 269.99
+  },
+  {
+    "id": "_ac1ql",
+    "name": "ows_shelves",
+    "room_id": "_h56b8",
+    "room": "Гардеробная",
+    "width_cm": 100,
+    "height_cm": 35,
+    "self_height_cm": 270,
+    "center_cm": [
+      182.8,
+      -2934.9
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_ff88b",
+    "name": "bathtub",
+    "room_id": "_jim73",
+    "room": "Ванная (ванна + унитаз + стиралка)",
+    "width_cm": 170,
+    "height_cm": 70,
+    "self_height_cm": 60,
+    "center_cm": [
+      -226.8,
+      -2910.4
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_0n4uv",
+    "name": "sink_table_susp",
+    "room_id": "_jim73",
+    "room": "Ванная (ванна + унитаз + стиралка)",
+    "width_cm": 80,
+    "height_cm": 40,
+    "self_height_cm": 38,
+    "center_cm": [
+      -148.6,
+      -2844.9
+    ],
+    "angle": 359.99
+  },
+  {
+    "id": "_ak5ho",
+    "name": "toilet_with_frame",
+    "room_id": "_jim73",
+    "room": "Ванная (ванна + унитаз + стиралка)",
+    "width_cm": 38,
+    "height_cm": 72,
+    "self_height_cm": 34,
+    "center_cm": [
+      -51.1,
+      -2948.2
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_kzwlj",
+    "name": "towel_dryer_electro",
+    "room_id": "_jim73",
+    "room": "Ванная (ванна + унитаз + стиралка)",
+    "width_cm": 40,
+    "height_cm": 15,
+    "self_height_cm": 60,
+    "center_cm": [
+      -61.5,
+      -2988.3
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_nsb5t",
+    "name": "washing_machine",
+    "room_id": "_jim73",
+    "room": "Ванная (ванна + унитаз + стиралка)",
+    "width_cm": 60,
+    "height_cm": 60,
+    "self_height_cm": 85,
+    "center_cm": [
+      -78.6,
+      -2854.9
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_t6gys",
+    "name": "bathroom_mirror",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 40,
+    "height_cm": 8,
+    "self_height_cm": 70,
+    "center_cm": [
+      751.2,
+      -2961.5
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_cvr09",
+    "name": "bathroom_mirror",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 60,
+    "height_cm": 8,
+    "self_height_cm": 200,
+    "center_cm": [
+      586.5,
+      -3121.9
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_63ss1",
+    "name": "bench",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 70,
+    "height_cm": 30,
+    "self_height_cm": 45,
+    "center_cm": [
+      481.9,
+      -2971.4
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_qbghq",
+    "name": "built_in_fridge",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 60,
+    "height_cm": 60,
+    "self_height_cm": 212,
+    "center_cm": [
+      959.6,
+      -3274.8
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_ejlt0",
+    "name": "built_in_fridge",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 60,
+    "height_cm": 60,
+    "self_height_cm": 212,
+    "center_cm": [
+      764.7,
+      -3065.7
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_riyse",
+    "name": "chair_ikea_jokkmokk",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 41,
+    "height_cm": 43,
+    "self_height_cm": 90,
+    "center_cm": [
+      826.2,
+      -3279.7
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_82v7w",
+    "name": "chair_ikea_jokkmokk",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 41,
+    "height_cm": 43,
+    "self_height_cm": 90,
+    "center_cm": [
+      773.9,
+      -3228.2
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_7907t",
+    "name": "chair_ikea_jokkmokk",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 41,
+    "height_cm": 43,
+    "self_height_cm": 90,
+    "center_cm": [
+      717.5,
+      -3283.3
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_wz4an",
+    "name": "chair_ikea_jokkmokk",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 41,
+    "height_cm": 43,
+    "self_height_cm": 90,
+    "center_cm": [
+      775.7,
+      -3334.8
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_fnlzn",
+    "name": "christmas_tree",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 115,
+    "height_cm": 115,
+    "self_height_cm": 180,
+    "center_cm": [
+      763.4,
+      -3490.3
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_0v355",
+    "name": "curtains",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 340,
+    "height_cm": 20,
+    "self_height_cm": 0,
+    "center_cm": [
+      814.1,
+      -3564.4
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_gsh0n",
+    "name": "dishwashing_machine",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 45,
+    "height_cm": 60,
+    "self_height_cm": 85,
+    "center_cm": [
+      818.0,
+      -3065.7
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_ttbbq",
+    "name": "extractor_fan",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 60,
+    "height_cm": 40,
+    "self_height_cm": 100,
+    "center_cm": [
+      971.1,
+      -3154.2
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_dk4y1",
+    "name": "hanger_hallway",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 90,
+    "height_cm": 25,
+    "self_height_cm": 146,
+    "center_cm": [
+      542.7,
+      -2946.0
+    ],
+    "angle": 0.029999999999973
+  },
+  {
+    "id": "_ub92d",
+    "name": "kids_folding_sofa",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 225,
+    "height_cm": 87,
+    "self_height_cm": 0,
+    "center_cm": [
+      917.9,
+      -3426.6
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_kavxb",
+    "name": "kitchen_box_corner",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 90,
+    "height_cm": 90,
+    "self_height_cm": 85,
+    "center_cm": [
+      945.5,
+      -3079.8
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_st9ng",
+    "name": "kitchen_box_penal",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 60,
+    "height_cm": 60,
+    "self_height_cm": 85,
+    "center_cm": [
+      959.6,
+      -3214.8
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_ej9kq",
+    "name": "kitchen_box_penal",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 60,
+    "height_cm": 60,
+    "self_height_cm": 85,
+    "center_cm": [
+      959.6,
+      -3154.8
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_46gt8",
+    "name": "kitchen_box_penal",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 60,
+    "height_cm": 60,
+    "self_height_cm": 85,
+    "center_cm": [
+      870.5,
+      -3065.7
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_hd1zn",
+    "name": "kitchen_box_wall_corner",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 60,
+    "height_cm": 60,
+    "self_height_cm": 72,
+    "center_cm": [
+      960.5,
+      -3064.8
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_fx686",
+    "name": "kitchen_box_wall_lift",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 60,
+    "height_cm": 30,
+    "self_height_cm": 72,
+    "center_cm": [
+      975.5,
+      -3214.8
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_jvvep",
+    "name": "kitchen_box_wall_lift",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 120,
+    "height_cm": 30,
+    "self_height_cm": 72,
+    "center_cm": [
+      870.5,
+      -3049.8
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_h8yox",
+    "name": "kitchen_box_wall_lift",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 45,
+    "height_cm": 30,
+    "self_height_cm": 72,
+    "center_cm": [
+      818.0,
+      -3049.8
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_yqyrv",
+    "name": "kitchen_box_wall_lift",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 30,
+    "height_cm": 30,
+    "self_height_cm": 72,
+    "center_cm": [
+      975.5,
+      -3109.8
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_efw26",
+    "name": "kitchen_sink",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 50,
+    "height_cm": 50,
+    "self_height_cm": 0,
+    "center_cm": [
+      869.6,
+      -3063.4
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_gnxqk",
+    "name": "radiator_old",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 40,
+    "height_cm": 6.5,
+    "self_height_cm": 60,
+    "center_cm": [
+      714.6,
+      -3566.4
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_uwz1k",
+    "name": "radiator_old",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 40,
+    "height_cm": 6.5,
+    "self_height_cm": 60,
+    "center_cm": [
+      -65.7,
+      -3008.6
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_br751",
+    "name": "radiator_steel",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 40,
+    "height_cm": 10,
+    "self_height_cm": 53,
+    "center_cm": [
+      714.9,
+      -3568.8
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_2ir5w",
+    "name": "table_round",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 100,
+    "height_cm": 100,
+    "self_height_cm": 75,
+    "center_cm": [
+      775.2,
+      -3281.5
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_pozxg",
+    "name": "threedoor_ward",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 170,
+    "height_cm": 70,
+    "self_height_cm": 270,
+    "center_cm": [
+      380.8,
+      -2970.0
+    ],
+    "angle": 0.029999999999973
+  },
+  {
+    "id": "_h9bi3",
+    "name": "tv",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 111,
+    "height_cm": 10,
+    "self_height_cm": 62,
+    "center_cm": [
+      649.3,
+      -3421.0
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_bry1x",
+    "name": "tv_drawer_unit",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 180,
+    "height_cm": 40,
+    "self_height_cm": 60,
+    "center_cm": [
+      664.3,
+      -3421.0
+    ],
+    "angle": 90
+  },
+  {
+    "id": "_fzi73",
+    "name": "wall_pullup_bar",
+    "room_id": "_klc3x",
+    "room": "Кухня-гостиная (включает прихожую и холл)",
+    "width_cm": 101,
+    "height_cm": 39,
+    "self_height_cm": 23,
+    "center_cm": [
+      -109.6,
+      -3105.9
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_7cuok",
+    "name": "bed_double",
+    "room_id": "_pcclc",
+    "room": "Спальня (родителей; без имени в проекте)",
+    "width_cm": 160,
+    "height_cm": 200,
+    "self_height_cm": 77,
+    "center_cm": [
+      -51.0,
+      -3346.8
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_lo588",
+    "name": "bedside_table",
+    "room_id": "_pcclc",
+    "room": "Спальня (родителей; без имени в проекте)",
+    "width_cm": 50,
+    "height_cm": 50,
+    "self_height_cm": 68,
+    "center_cm": [
+      23.0,
+      -3452.1
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_xwt2a",
+    "name": "bedside_table",
+    "room_id": "_pcclc",
+    "room": "Спальня (родителей; без имени в проекте)",
+    "width_cm": 50,
+    "height_cm": 50,
+    "self_height_cm": 68,
+    "center_cm": [
+      23.0,
+      -3242.1
+    ],
+    "angle": 270
+  },
+  {
+    "id": "_pnc9s",
+    "name": "commode",
+    "room_id": "_pcclc",
+    "room": "Спальня (родителей; без имени в проекте)",
+    "width_cm": 150,
+    "height_cm": 40,
+    "self_height_cm": 68,
+    "center_cm": [
+      -240.3,
+      -3498.8
+    ],
+    "angle": 90.03
+  },
+  {
+    "id": "_c2ent",
+    "name": "curtains",
+    "room_id": "_pcclc",
+    "room": "Спальня (родителей; без имени в проекте)",
+    "width_cm": 180,
+    "height_cm": 20,
+    "self_height_cm": 0,
+    "center_cm": [
+      -252.2,
+      -3309.8
+    ],
+    "angle": 90.03
+  },
+  {
+    "id": "_vs12t",
+    "name": "curtains",
+    "room_id": "_pcclc",
+    "room": "Спальня (родителей; без имени в проекте)",
+    "width_cm": 180,
+    "height_cm": 20,
+    "self_height_cm": 0,
+    "center_cm": [
+      -80.9,
+      -3564.3
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_hj4ad",
+    "name": "office_chair",
+    "room_id": "_pcclc",
+    "room": "Спальня (родителей; без имени в проекте)",
+    "width_cm": 50,
+    "height_cm": 50,
+    "self_height_cm": 112,
+    "center_cm": [
+      -114.0,
+      -3488.9
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_2e840",
+    "name": "radiator_old",
+    "room_id": "_pcclc",
+    "room": "Спальня (родителей; без имени в проекте)",
+    "width_cm": 80,
+    "height_cm": 6.5,
+    "self_height_cm": 60,
+    "center_cm": [
+      -5.0,
+      -3565.0
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_r8xsz",
+    "name": "radiator_steel",
+    "room_id": "_pcclc",
+    "room": "Спальня (родителей; без имени в проекте)",
+    "width_cm": 80,
+    "height_cm": 10,
+    "self_height_cm": 53,
+    "center_cm": [
+      -5.6,
+      -3568.7
+    ],
+    "angle": 180
+  },
+  {
+    "id": "_dp1yt",
+    "name": "tv",
+    "room_id": "_pcclc",
+    "room": "Спальня (родителей; без имени в проекте)",
+    "width_cm": 113,
+    "height_cm": 10,
+    "self_height_cm": 64,
+    "center_cm": [
+      -256.5,
+      -3508.0
+    ],
+    "angle": 90.03
+  },
+  {
+    "id": "_kyreq",
+    "name": "ward_double",
+    "room_id": "_pcclc",
+    "room": "Спальня (родителей; без имени в проекте)",
+    "width_cm": 190,
+    "height_cm": 60,
+    "self_height_cm": 270,
+    "center_cm": [
+      -166.9,
+      -3166.6
+    ],
+    "angle": 0
+  },
+  {
+    "id": "_ffu4c",
+    "name": "work_table",
+    "room_id": "_pcclc",
+    "room": "Спальня (родителей; без имени в проекте)",
+    "width_cm": 120,
+    "height_cm": 60,
+    "self_height_cm": 75,
+    "center_cm": [
+      -112.4,
+      -3519.4
+    ],
+    "angle": 180
+  }
+]

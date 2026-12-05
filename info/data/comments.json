@@ -1,0 +1,562 @@
+[
+  {
+    "id": "_qaz1f",
+    "text": "Торшер",
+    "label_pos_cm": [
+      165.3,
+      -3662.5
+    ],
+    "points_to_cm": [
+      [
+        83.7,
+        -3242.0
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": "torchere"
+  },
+  {
+    "id": "_r2ju6",
+    "text": "макияжный \nстолик",
+    "label_pos_cm": [
+      338.3,
+      -3664.4
+    ],
+    "points_to_cm": [
+      [
+        309.9,
+        -3519.7
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_44lc6",
+    "text": "Сушилка для\nбелья",
+    "label_pos_cm": [
+      -2.1,
+      -3040.4
+    ],
+    "points_to_cm": [
+      [
+        -5.7,
+        -3034.6
+      ]
+    ],
+    "plan_sheet": "c",
+    "attached_item": null
+  },
+  {
+    "id": "_oa5i6",
+    "text": "Надо как то использовать:\nнапример придумать \nвыдвижную тумбу.\nФасад этой тумбы\n должен вписываться \nв дизайн",
+    "label_pos_cm": [
+      873.7,
+      -2821.5
+    ],
+    "points_to_cm": [
+      [
+        773.1,
+        -3008.6
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_btfas",
+    "text": "Макияжное зеркало \nс подсветкой",
+    "label_pos_cm": [
+      796.5,
+      -2819.5
+    ],
+    "points_to_cm": [
+      [
+        752.7,
+        -2951.1
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_lyhf1",
+    "text": "Раздевалка \nбыстрого \nдоступа (крючки)",
+    "label_pos_cm": [
+      518.9,
+      -2829.6
+    ],
+    "points_to_cm": [
+      [
+        565.2,
+        -2954.6
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_0rsku",
+    "text": "Варачная панель",
+    "label_pos_cm": [
+      1055.4,
+      -3275.0
+    ],
+    "points_to_cm": [
+      [
+        942.8,
+        -3152.5
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_sicud",
+    "text": "Внутри круглая карусель\nдля всякой посуды.\n(Я понимаю что такой угол сейчас не в моде, но это очень функционально)",
+    "label_pos_cm": [
+      1044.6,
+      -3017.6
+    ],
+    "points_to_cm": [
+      [
+        929.4,
+        -3099.2
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_di2qd",
+    "text": "Торшер",
+    "label_pos_cm": [
+      622.0,
+      -3671.4
+    ],
+    "points_to_cm": [
+      [
+        601.8,
+        -3512.0
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": "torchere"
+  },
+  {
+    "id": "_xztoq",
+    "text": "шкаф для книг",
+    "label_pos_cm": [
+      467.9,
+      -3657.3
+    ],
+    "points_to_cm": [
+      [
+        374.4,
+        -3334.3
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_o4t6s",
+    "text": "Зеркало в \nполный рост",
+    "label_pos_cm": [
+      585.7,
+      -2831.7
+    ],
+    "points_to_cm": [
+      [
+        610.6,
+        -3121.7
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_irlu6",
+    "text": "диван кровать",
+    "label_pos_cm": [
+      1056.5,
+      -3387.4
+    ],
+    "points_to_cm": [
+      [
+        944.7,
+        -3380.8
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_f7w9v",
+    "text": "Полка настенная",
+    "label_pos_cm": [
+      388.9,
+      -3667.1
+    ],
+    "points_to_cm": [
+      [
+        366.2,
+        -3470.1
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_y6m3k",
+    "text": "Полка настенная",
+    "label_pos_cm": [
+      108.8,
+      -3653.3
+    ],
+    "points_to_cm": [
+      [
+        68.4,
+        -3444.5
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_hhhfo",
+    "text": "Кресло",
+    "label_pos_cm": [
+      302.8,
+      -3676.5
+    ],
+    "points_to_cm": [
+      [
+        243.7,
+        -3513.5
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_qrauk",
+    "text": "Кресло",
+    "label_pos_cm": [
+      563.8,
+      -3675.0
+    ],
+    "points_to_cm": [
+      [
+        532.9,
+        -3516.5
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_zelbm",
+    "text": "Новагодняя Ёлка",
+    "label_pos_cm": [
+      720.8,
+      -3652.0
+    ],
+    "points_to_cm": [
+      [
+        756.0,
+        -3501.8
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_erflo",
+    "text": "Храниение (Везде много  полок)",
+    "label_pos_cm": [
+      -342.1,
+      -2953.4
+    ],
+    "points_to_cm": [
+      [
+        -245.8,
+        -3063.2
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_4r38n",
+    "text": "Душ",
+    "label_pos_cm": [
+      173.9,
+      -2764.5
+    ],
+    "points_to_cm": [
+      [
+        104.4,
+        -2863.6
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_2esfp",
+    "text": "Гардеробная",
+    "label_pos_cm": [
+      305.3,
+      -2729.5
+    ],
+    "points_to_cm": [
+      [
+        227.7,
+        -2912.8
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_iap3z",
+    "text": "Комната сына",
+    "label_pos_cm": [
+      499.6,
+      -3844.2
+    ],
+    "points_to_cm": [
+      [
+        477.1,
+        -3503.1
+      ]
+    ],
+    "plan_sheet": "c",
+    "attached_item": null
+  },
+  {
+    "id": "_27els",
+    "text": "Комната дочки",
+    "label_pos_cm": [
+      210.5,
+      -3839.1
+    ],
+    "points_to_cm": [
+      [
+        203.4,
+        -3508.1
+      ]
+    ],
+    "plan_sheet": "c",
+    "attached_item": null
+  },
+  {
+    "id": "_p72fw",
+    "text": "место для сумок",
+    "label_pos_cm": [
+      463.0,
+      -2817.1
+    ],
+    "points_to_cm": [
+      [
+        485.0,
+        -2970.2
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_wncwa",
+    "text": "Комод",
+    "label_pos_cm": [
+      -187.1,
+      -3644.9
+    ],
+    "points_to_cm": [
+      [
+        -236.0,
+        -3441.5
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_2toaj",
+    "text": "Заложить возможность\nустановки ТВ",
+    "label_pos_cm": [
+      429.3,
+      -3680.9
+    ],
+    "points_to_cm": [
+      [
+        356.8,
+        -3321.1
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_khewf",
+    "text": "Рабочее место\nЕсли получается",
+    "label_pos_cm": [
+      -63.4,
+      -3669.6
+    ],
+    "points_to_cm": [
+      [
+        -130.2,
+        -3539.3
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_gfj2w",
+    "text": "ТВ",
+    "label_pos_cm": [
+      -253.4,
+      -3647.1
+    ],
+    "points_to_cm": [
+      [
+        -254.0,
+        -3511.2
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_m4r6x",
+    "text": "ТВ зона",
+    "label_pos_cm": [
+      679.0,
+      -3700.0
+    ],
+    "points_to_cm": [
+      [
+        648.1,
+        -3441.5
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_nokeh",
+    "text": "Книжный шкаф",
+    "label_pos_cm": [
+      138.0,
+      -3662.9
+    ],
+    "points_to_cm": [
+      [
+        77.8,
+        -3333.5
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_01uie",
+    "text": "Учесть\nОткрывание люка стиралки",
+    "label_pos_cm": [
+      -60.8,
+      -2660.7
+    ],
+    "points_to_cm": [
+      [
+        -79.6,
+        -2842.7
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_l5191",
+    "text": "Предусмотреть фальш стену\nдля трубы канализиции ванной, стрилки и т.д.",
+    "label_pos_cm": [
+      -2.2,
+      -2602.9
+    ],
+    "points_to_cm": [
+      [
+        -58.9,
+        -2817.7
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_poojb",
+    "text": "Раздвижная дверь \n(тогда нет конфликта с дверью  ванной))\nили обычная дверь 600",
+    "label_pos_cm": [
+      -329.9,
+      -3148.3
+    ],
+    "points_to_cm": [
+      [
+        -180.1,
+        -3062.0
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_ns753",
+    "text": "Душ на подиуме",
+    "label_pos_cm": [
+      127.7,
+      -2703.5
+    ],
+    "points_to_cm": [
+      [
+        66.8,
+        -2835.2
+      ]
+    ],
+    "plan_sheet": "furniture",
+    "attached_item": null
+  },
+  {
+    "id": "_klal6",
+    "text": "Электр. полотенцесушитель",
+    "label_pos_cm": [
+      -39.6,
+      -2628.0
+    ],
+    "points_to_cm": [
+      [
+        -61.5,
+        -2988.3
+      ]
+    ],
+    "plan_sheet": "santeh",
+    "attached_item": "towel_dryer_electro"
+  },
+  {
+    "id": "_9tz2a",
+    "text": "Электр. полотенцесушитель",
+    "label_pos_cm": [
+      75.3,
+      -2640.6
+    ],
+    "points_to_cm": [
+      [
+        47.1,
+        -2988.3
+      ]
+    ],
+    "plan_sheet": "santeh",
+    "attached_item": "towel_dryer_electro"
+  }
+]
